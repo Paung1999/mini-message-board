@@ -1,0 +1,22 @@
+<html>
+    <header>
+        <title>new message</title>
+    </header>
+    <body>
+        <h1>new message</h1>
+        
+        <%- include('navbar', {links: links}) %>
+
+        <hr>
+
+        <form method="post" action="/new">
+
+            <input type="text" name="user" placeholder="user">
+            <br>
+            <input type="text" name="message" placeholder="text">
+            <br>
+            <input type="submit" value="send">
+
+        </form>
+    </body>
+</html>

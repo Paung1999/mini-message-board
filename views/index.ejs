@@ -1,0 +1,21 @@
+<html>
+    <body>
+        <h1>Messages</h1>
+
+        <%- include('navbar', {links: links}) %>
+
+        <hr>
+        
+        <% messages.forEach((message) => { %>
+            <div>
+               <strong><%= message.text %></strong>
+                <br>
+               <em><%= message.user %></em>
+                <br>
+               <small><%= (message.added && message.added.toLocaleString) ? message.added.toLocaleString() : message.added %></small>
+
+            </div>
+
+        <% }) %>
+    </body>
+</html>
