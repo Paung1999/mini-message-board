@@ -8,9 +8,9 @@
         
         <% messages.forEach((message) => { %>
             <div>
-               <strong><%= message.text %></strong>
+               <strong><%= message.message_code %></strong>
                 <br>
-               <em><%= message.user %></em>
+               <em><%= message.username %></em>
                 <br>
                <small><%= (message.added && message.added.toLocaleString) ? message.added.toLocaleString() : message.added %></small>
 
